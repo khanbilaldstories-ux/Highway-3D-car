@@ -1,0 +1,6 @@
+{
+  "name": "Real Highway Racing 3D",
+  "description": "Ultra-realistic full 3D endless highway car racing game with realistic traffic AI, sports car physics, dynamic lighting, procedural audio, and responsive mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
